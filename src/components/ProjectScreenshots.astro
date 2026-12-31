@@ -34,7 +34,7 @@ const position = (index: number) => `${index + 1} ${labels.screenshotOf} ${scree
       <figure class="m-0 overflow-hidden border border-line bg-panel">
         <button class="block w-full cursor-zoom-in bg-panel focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-accent" type="button" data-lightbox-trigger aria-label={`${labels.enlargeScreenshot}: ${screenshots[0].alt[locale]}`}>
           <img
-            class="block aspect-video w-full bg-panel object-contain"
+            class="block h-auto w-full"
             src={screenshots[0].path}
             width={screenshots[0].width}
             height={screenshots[0].height}
@@ -69,7 +69,7 @@ const position = (index: number) => `${index + 1} ${labels.screenshotOf} ${scree
             >
               <button class="block w-full cursor-zoom-in bg-panel focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-accent" type="button" data-lightbox-trigger aria-label={`${labels.enlargeScreenshot}: ${screenshot.alt[locale]}`}>
                 <img
-                  class="block aspect-video w-full bg-panel object-contain"
+                  class="block h-auto w-full"
                   src={screenshot.path}
                   width={screenshot.width}
                   height={screenshot.height}
